@@ -575,10 +575,10 @@
     "neutral": false,
     "arena": "Moda Center",
     "city": "Portland",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "L",
+    "pts": 94,
+    "oppPts": 116,
     "tv": {
       "status": "on",
       "name": "INDEPENDENT",
@@ -633,6 +633,52 @@
     "oppPts": null,
     "tv": {
       "status": "none"
+    }
+  },
+  {
+    "id": "401937106",
+    "tipUtc": "2026-12-08T01:00:00Z",
+    "date": "2026-12-07",
+    "time": "6:00 PM",
+    "seasonType": "reg",
+    "opponent": "New Orleans Pelicans",
+    "opponentShort": "Pelicans",
+    "opponentAbbr": "NO",
+    "opponentId": "3",
+    "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/no.png",
+    "isHome": false,
+    "neutral": false,
+    "arena": "Smoothie King Center",
+    "city": "New Orleans",
+    "status": "pre",
+    "wl": null,
+    "pts": null,
+    "oppPts": null,
+    "tv": {
+      "status": "tba"
+    }
+  },
+  {
+    "id": "401937114",
+    "tipUtc": "2026-12-11T03:00:00Z",
+    "date": "2026-12-10",
+    "time": "8:00 PM",
+    "seasonType": "reg",
+    "opponent": "Denver Nuggets",
+    "opponentShort": "Nuggets",
+    "opponentAbbr": "DEN",
+    "opponentId": "7",
+    "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/den.png",
+    "isHome": true,
+    "neutral": false,
+    "arena": "Chase Center",
+    "city": "San Francisco",
+    "status": "pre",
+    "wl": null,
+    "pts": null,
+    "oppPts": null,
+    "tv": {
+      "status": "tba"
     }
   },
   {

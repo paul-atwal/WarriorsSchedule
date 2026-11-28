@@ -1,7 +1,18 @@
 {
-  "updated": "2026-11-27T20:24:12Z",
+  "updated": "2026-11-28T19:13:04Z",
   "curryId": "3975",
   "injuries": [
+    {
+      "athleteId": "4997536",
+      "name": "Gui Santos",
+      "position": "F",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png",
+      "status": "Day-To-Day",
+      "injury": "Knee",
+      "returnDate": "2026-11-29",
+      "comment": "Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return.",
+      "updated": "2026-11-28T16:15Z"
+    },
     {
       "athleteId": "3975",
       "name": "Stephen Curry",
@@ -10,8 +21,8 @@
       "status": "Out",
       "injury": "Right abdomen",
       "returnDate": "2026-12-12",
-      "comment": "Curry (abdomen) will be re-evaluated Friday after Thanksgiving, Anthony Slater of ESPN.com reports.",
-      "updated": "2026-11-26T01:36Z"
+      "comment": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports",
+      "updated": "2026-11-28T00:47Z"
     },
     {
       "athleteId": "3102531",
@@ -49,6 +60,11 @@
   ],
   "articles": [
     {
+      "headline": "Warriors rule Steph Curry out for next 3 games with oblique injury",
+      "published": "2026-11-28T12:49:10Z",
+      "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games"
+    },
+    {
       "headline": "Draymond Green swats back at online critics, fuels Warriors' win over Celtics",
       "published": "2026-11-25T12:42:41Z",
       "url": "https://www.espn.com/nba/story/_/id/50570668/vocal-green-defensive-stop-buzzer-fuels-warriors-win"
@@ -77,16 +93,6 @@
       "headline": "Warriors lose guard Brandon Williams to mild hamstring strain",
       "published": "2026-11-10T22:39:10Z",
       "url": "https://www.espn.com/nba/story/_/id/50446131/sources-warriors-lose-brandon-williams-hamstring-strain"
-    },
-    {
-      "headline": "Golden State Warriors guard Will Richard sidelined with torn ligament in thumb",
-      "published": "2026-11-09T05:31:13Z",
-      "url": "https://www.espn.com/nba/story/_/id/50429468/warriors-guard-richard-torn-ligament-thumb"
-    },
-    {
-      "headline": "Stephen Curry's latest history-making night keeps Warriors rolling",
-      "published": "2026-11-08T17:55:40Z",
-      "url": "https://www.espn.com/nba/story/_/id/50417316/remarkable-curry-latest-history-making-night-keeps-warriors-rolling"
     }
   ]
 }
