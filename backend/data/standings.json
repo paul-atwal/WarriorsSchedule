@@ -10,10 +10,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/phi.png",
         "seed": 1,
         "w": 16,
-        "l": 4,
-        "pct": ".800",
+        "l": 5,
+        "pct": ".762",
         "gb": "-",
-        "record": "16-4"
+        "record": "16-5"
       },
       {
         "id": "1",
@@ -24,7 +24,7 @@
         "w": 12,
         "l": 6,
         "pct": ".667",
-        "gb": "3",
+        "gb": "2.5",
         "record": "12-6"
       },
       {
@@ -36,7 +36,7 @@
         "w": 12,
         "l": 6,
         "pct": ".667",
-        "gb": "3",
+        "gb": "2.5",
         "record": "12-6"
       },
       {
@@ -48,7 +48,7 @@
         "w": 12,
         "l": 7,
         "pct": ".632",
-        "gb": "3.5",
+        "gb": "3",
         "record": "12-7"
       },
       {
@@ -60,7 +60,7 @@
         "w": 12,
         "l": 7,
         "pct": ".632",
-        "gb": "3.5",
+        "gb": "3",
         "record": "12-7"
       },
       {
@@ -72,7 +72,7 @@
         "w": 11,
         "l": 7,
         "pct": ".611",
-        "gb": "4",
+        "gb": "3.5",
         "record": "11-7"
       },
       {
@@ -84,7 +84,7 @@
         "w": 9,
         "l": 10,
         "pct": ".474",
-        "gb": "6.5",
+        "gb": "6",
         "record": "9-10"
       },
       {
@@ -93,11 +93,11 @@
         "name": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/orl.png",
         "seed": 8,
-        "w": 7,
+        "w": 8,
         "l": 10,
-        "pct": ".412",
-        "gb": "7.5",
-        "record": "7-10"
+        "pct": ".444",
+        "gb": "6.5",
+        "record": "8-10"
       },
       {
         "id": "28",
@@ -108,32 +108,32 @@
         "w": 7,
         "l": 11,
         "pct": ".389",
-        "gb": "8",
+        "gb": "7.5",
         "record": "7-11"
-      },
-      {
-        "id": "27",
-        "abbr": "WSH",
-        "name": "Wizards",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/wsh.png",
-        "seed": 10,
-        "w": 7,
-        "l": 12,
-        "pct": ".368",
-        "gb": "8.5",
-        "record": "7-12"
       },
       {
         "id": "4",
         "abbr": "CHI",
         "name": "Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/chi.png",
-        "seed": 11,
-        "w": 6,
+        "seed": 10,
+        "w": 7,
         "l": 12,
-        "pct": ".333",
-        "gb": "9",
-        "record": "6-12"
+        "pct": ".368",
+        "gb": "8",
+        "record": "7-12"
+      },
+      {
+        "id": "27",
+        "abbr": "WSH",
+        "name": "Wizards",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/wsh.png",
+        "seed": 11,
+        "w": 7,
+        "l": 13,
+        "pct": ".350",
+        "gb": "8.5",
+        "record": "7-13"
       },
       {
         "id": "11",
@@ -142,33 +142,33 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/ind.png",
         "seed": 12,
         "w": 6,
-        "l": 13,
-        "pct": ".316",
+        "l": 14,
+        "pct": ".300",
         "gb": "9.5",
-        "record": "6-13"
-      },
-      {
-        "id": "30",
-        "abbr": "CHA",
-        "name": "Hornets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cha.png",
-        "seed": 13,
-        "w": 4,
-        "l": 13,
-        "pct": ".235",
-        "gb": "10.5",
-        "record": "4-13"
+        "record": "6-14"
       },
       {
         "id": "17",
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bkn.png",
+        "seed": 13,
+        "w": 5,
+        "l": 14,
+        "pct": ".263",
+        "gb": "10",
+        "record": "5-14"
+      },
+      {
+        "id": "30",
+        "abbr": "CHA",
+        "name": "Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cha.png",
         "seed": 14,
         "w": 4,
         "l": 14,
         "pct": ".222",
-        "gb": "11",
+        "gb": "10.5",
         "record": "4-14"
       },
       {
@@ -177,11 +177,11 @@
         "name": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mil.png",
         "seed": 15,
-        "w": 2,
+        "w": 3,
         "l": 18,
-        "pct": ".100",
-        "gb": "14",
-        "record": "2-18"
+        "pct": ".143",
+        "gb": "13",
+        "record": "3-18"
       }
     ],
     "west": [
@@ -210,10 +210,10 @@
         "record": "15-4"
       },
       {
-        "id": "29",
-        "abbr": "MEM",
-        "name": "Grizzlies",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mem.png",
+        "id": "10",
+        "abbr": "HOU",
+        "name": "Rockets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/hou.png",
         "seed": 3,
         "w": 15,
         "l": 5,
@@ -222,16 +222,16 @@
         "record": "15-5"
       },
       {
-        "id": "10",
-        "abbr": "HOU",
-        "name": "Rockets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/hou.png",
+        "id": "29",
+        "abbr": "MEM",
+        "name": "Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mem.png",
         "seed": 4,
-        "w": 14,
+        "w": 15,
         "l": 5,
-        "pct": ".737",
-        "gb": "1.5",
-        "record": "14-5"
+        "pct": ".750",
+        "gb": "1",
+        "record": "15-5"
       },
       {
         "id": "16",
@@ -282,10 +282,10 @@
         "record": "12-7"
       },
       {
-        "id": "25",
-        "abbr": "OKC",
-        "name": "Thunder",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/okc.png",
+        "id": "9",
+        "abbr": "GS",
+        "name": "Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png",
         "seed": 9,
         "w": 10,
         "l": 9,
@@ -294,16 +294,16 @@
         "record": "10-9"
       },
       {
-        "id": "9",
-        "abbr": "GS",
-        "name": "Warriors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png",
+        "id": "25",
+        "abbr": "OKC",
+        "name": "Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/okc.png",
         "seed": 10,
         "w": 10,
-        "l": 9,
-        "pct": ".526",
-        "gb": "5.5",
-        "record": "10-9"
+        "l": 10,
+        "pct": ".500",
+        "gb": "6",
+        "record": "10-10"
       },
       {
         "id": "21",

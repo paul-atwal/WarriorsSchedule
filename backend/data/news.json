@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:13:04Z",
+  "updated": "2026-11-29T19:38:13Z",
   "curryId": "3975",
   "injuries": [
     {
@@ -8,10 +8,10 @@
       "position": "F",
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png",
       "status": "Day-To-Day",
-      "injury": "Knee",
+      "injury": "Left knee (soreness)",
       "returnDate": "2026-11-29",
-      "comment": "Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return.",
-      "updated": "2026-11-28T16:15Z"
+      "comment": "Santos (knee) is questionable for Sunday's game against the Clippers.",
+      "updated": "2026-11-29T01:06Z"
     },
     {
       "athleteId": "3975",
