@@ -601,10 +601,10 @@
     "neutral": false,
     "arena": "Chase Center",
     "city": "San Francisco",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "W",
+    "pts": 105,
+    "oppPts": 103,
     "tv": {
       "status": "on",
       "name": "Sportsnet Pacific",
@@ -655,7 +655,10 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "on",
+      "name": "Sportsnet Pacific",
+      "number": "911",
+      "logo": "https://zpmc.tmsimg.com/h3/NowShowing/61714/s61714_ll_h15_aa.png"
     }
   },
   {
@@ -678,7 +681,7 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "none"
     }
   },
   {

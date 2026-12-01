@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:38:13Z",
+  "updated": "2026-12-01T00:30:34Z",
   "curryId": "3975",
   "injuries": [
     {
@@ -9,9 +9,31 @@
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png",
       "status": "Day-To-Day",
       "injury": "Left knee (soreness)",
-      "returnDate": "2026-11-29",
-      "comment": "Santos (knee) is questionable for Sunday's game against the Clippers.",
-      "updated": "2026-11-29T01:06Z"
+      "returnDate": "2026-12-01",
+      "comment": "Santos (knee) is questionable for Tuesday's game against the Jazz.",
+      "updated": "2026-11-30T22:39Z"
+    },
+    {
+      "athleteId": "4709138",
+      "name": "Brandin Podziemski",
+      "position": "G",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
+      "status": "Day-To-Day",
+      "injury": "Left knee (bruise)",
+      "returnDate": "2026-12-01",
+      "comment": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
+      "updated": "2026-11-30T22:36Z"
+    },
+    {
+      "athleteId": "4066436",
+      "name": "De'Anthony Melton",
+      "position": "G",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
+      "status": "Day-To-Day",
+      "injury": "Right ankle (soreness)",
+      "returnDate": "2026-12-01",
+      "comment": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
+      "updated": "2026-11-30T22:32Z"
     },
     {
       "athleteId": "3975",
@@ -20,9 +42,9 @@
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
       "status": "Out",
       "injury": "Right abdomen",
-      "returnDate": "2026-12-12",
-      "comment": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports",
-      "updated": "2026-11-28T00:47Z"
+      "returnDate": "2026-12-07",
+      "comment": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
+      "updated": "2026-11-30T20:31Z"
     },
     {
       "athleteId": "3102531",
@@ -42,7 +64,7 @@
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/4432171.png",
       "status": "Out",
       "injury": "Left knee (surgery)",
-      "returnDate": "2026-12-01",
+      "returnDate": "2026-12-07",
       "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
       "updated": "2026-10-16T16:14Z"
     },
@@ -59,6 +81,11 @@
     }
   ],
   "articles": [
+    {
+      "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+      "published": "2026-11-30T05:10:37Z",
+      "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
+    },
     {
       "headline": "Warriors rule Steph Curry out for next 3 games with oblique injury",
       "published": "2026-11-28T12:49:10Z",
