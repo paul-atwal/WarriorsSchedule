@@ -1,40 +1,7 @@
 {
-  "updated": "2026-12-01T00:30:34Z",
+  "updated": "2026-12-02T09:36:47Z",
   "curryId": "3975",
   "injuries": [
-    {
-      "athleteId": "4997536",
-      "name": "Gui Santos",
-      "position": "F",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png",
-      "status": "Day-To-Day",
-      "injury": "Left knee (soreness)",
-      "returnDate": "2026-12-01",
-      "comment": "Santos (knee) is questionable for Tuesday's game against the Jazz.",
-      "updated": "2026-11-30T22:39Z"
-    },
-    {
-      "athleteId": "4709138",
-      "name": "Brandin Podziemski",
-      "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
-      "status": "Day-To-Day",
-      "injury": "Left knee (bruise)",
-      "returnDate": "2026-12-01",
-      "comment": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
-      "updated": "2026-11-30T22:36Z"
-    },
-    {
-      "athleteId": "4066436",
-      "name": "De'Anthony Melton",
-      "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
-      "status": "Day-To-Day",
-      "injury": "Right ankle (soreness)",
-      "returnDate": "2026-12-01",
-      "comment": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
-      "updated": "2026-11-30T22:32Z"
-    },
     {
       "athleteId": "3975",
       "name": "Stephen Curry",
