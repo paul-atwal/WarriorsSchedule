@@ -118,18 +118,18 @@
     ]
   },
   "14": {
-    "record": "13-7",
+    "record": "14-7",
     "scorers": [
       {
         "name": "Giannis Antetokounmpo",
         "position": "Forward",
-        "ppg": 28.4,
+        "ppg": 28.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png"
       },
       {
         "name": "Bam Adebayo",
         "position": "Center",
-        "ppg": 18.8,
+        "ppg": 19.0,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png"
       },
       {
@@ -325,12 +325,12 @@
     ]
   },
   "22": {
-    "record": "14-7",
+    "record": "15-7",
     "scorers": [
       {
         "name": "Deni Avdija",
         "position": "Forward",
-        "ppg": 23.7,
+        "ppg": 23.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png"
       },
       {
@@ -342,7 +342,7 @@
       {
         "name": "Ja Morant",
         "position": "Guard",
-        "ppg": 16.5,
+        "ppg": 16.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png"
       }
     ]
@@ -417,7 +417,7 @@
     ]
   },
   "26": {
-    "record": "5-17",
+    "record": "5-18",
     "scorers": [
       {
         "name": "Keyonte George",
@@ -434,30 +434,30 @@
       {
         "name": "Darryn Peterson",
         "position": "Guard",
-        "ppg": 16.4,
+        "ppg": 16.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png"
       }
     ]
   },
   "27": {
-    "record": "7-14",
+    "record": "7-15",
     "scorers": [
       {
         "name": "Anthony Davis",
         "position": "Forward",
-        "ppg": 25.3,
+        "ppg": 24.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png"
       },
       {
         "name": "Kyshawn George",
         "position": "Forward",
-        "ppg": 17.6,
+        "ppg": 18.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png"
       },
       {
         "name": "Trae Young",
         "position": "Guard",
-        "ppg": 17.6,
+        "ppg": 17.3,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png"
       }
     ]
@@ -555,7 +555,7 @@
     ]
   },
   "4": {
-    "record": "8-12",
+    "record": "8-13",
     "scorers": [
       {
         "name": "Norman Powell",
@@ -572,18 +572,18 @@
       {
         "name": "Matas Buzelis",
         "position": "Forward",
-        "ppg": 16.5,
+        "ppg": 16.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png"
       }
     ]
   },
   "5": {
-    "record": "9-12",
+    "record": "10-12",
     "scorers": [
       {
         "name": "Donovan Mitchell",
         "position": "Guard",
-        "ppg": 25.2,
+        "ppg": 25.0,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png"
       },
       {
