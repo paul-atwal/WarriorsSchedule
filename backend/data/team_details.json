@@ -3,18 +3,18 @@
     "record": "11-10"
   },
   "1": {
-    "record": "13-8",
+    "record": "14-8",
     "scorers": [
       {
         "name": "Jalen Johnson",
         "position": "Forward",
-        "ppg": 20.7,
+        "ppg": 20.8,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png"
       },
       {
         "name": "Nickeil Alexander-Walker",
         "position": "Guard",
-        "ppg": 20.3,
+        "ppg": 20.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png"
       },
       {
@@ -279,12 +279,12 @@
     ]
   },
   "20": {
-    "record": "18-5",
+    "record": "18-6",
     "scorers": [
       {
         "name": "Tyrese Maxey",
         "position": "Guard",
-        "ppg": 25.1,
+        "ppg": 24.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png"
       },
       {
@@ -296,7 +296,7 @@
       {
         "name": "Joel Embiid",
         "position": "Center",
-        "ppg": 19.6,
+        "ppg": 19.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png"
       }
     ]
@@ -371,24 +371,24 @@
     ]
   },
   "24": {
-    "record": "18-5",
+    "record": "19-5",
     "scorers": [
       {
         "name": "Victor Wembanyama",
         "position": "Forward",
-        "ppg": 31.0,
+        "ppg": 31.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png"
       },
       {
         "name": "Dylan Harper",
         "position": "Guard",
-        "ppg": 19.0,
+        "ppg": 19.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png"
       },
       {
         "name": "Stephon Castle",
         "position": "Guard",
-        "ppg": 17.6,
+        "ppg": 17.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png"
       }
     ]
@@ -601,24 +601,24 @@
     ]
   },
   "6": {
-    "record": "12-9",
+    "record": "12-10",
     "scorers": [
       {
         "name": "Cooper Flagg",
         "position": "Forward",
-        "ppg": 24.6,
+        "ppg": 25.2,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png"
       },
       {
         "name": "Kyrie Irving",
         "position": "Guard",
-        "ppg": 20.5,
+        "ppg": 20.3,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/6442.png"
       },
       {
         "name": "P.J. Washington",
         "position": "Forward",
-        "ppg": 13.7,
+        "ppg": 13.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4278078.png"
       }
     ]
