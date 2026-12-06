@@ -28,16 +28,16 @@
         "record": "14-7"
       },
       {
-        "id": "8",
-        "abbr": "DET",
-        "name": "Pistons",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/det.png",
+        "id": "2",
+        "abbr": "BOS",
+        "name": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bos.png",
         "seed": 3,
-        "w": 14,
-        "l": 7,
-        "pct": ".667",
+        "w": 15,
+        "l": 8,
+        "pct": ".652",
         "gb": "2.5",
-        "record": "14-7"
+        "record": "15-8"
       },
       {
         "id": "1",
@@ -52,10 +52,10 @@
         "record": "14-8"
       },
       {
-        "id": "2",
-        "abbr": "BOS",
-        "name": "Celtics",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bos.png",
+        "id": "8",
+        "abbr": "DET",
+        "name": "Pistons",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/det.png",
         "seed": 5,
         "w": 14,
         "l": 8,
@@ -234,22 +234,22 @@
         "record": "17-6"
       },
       {
-        "id": "22",
-        "abbr": "POR",
-        "name": "Trail Blazers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png",
-        "seed": 5,
-        "w": 15,
-        "l": 7,
-        "pct": ".682",
-        "gb": "3",
-        "record": "15-7"
-      },
-      {
         "id": "29",
         "abbr": "MEM",
         "name": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mem.png",
+        "seed": 5,
+        "w": 16,
+        "l": 8,
+        "pct": ".667",
+        "gb": "3",
+        "record": "16-8"
+      },
+      {
+        "id": "22",
+        "abbr": "POR",
+        "name": "Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png",
         "seed": 6,
         "w": 15,
         "l": 8,

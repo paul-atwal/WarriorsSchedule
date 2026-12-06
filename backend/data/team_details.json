@@ -256,7 +256,7 @@
     ]
   },
   "2": {
-    "record": "14-8",
+    "record": "15-8",
     "scorers": [
       {
         "name": "Jayson Tatum",
@@ -267,13 +267,13 @@
       {
         "name": "Paul George",
         "position": "Forward",
-        "ppg": 19.3,
+        "ppg": 19.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png"
       },
       {
         "name": "Payton Pritchard",
         "position": "Guard",
-        "ppg": 13.0,
+        "ppg": 13.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png"
       }
     ]
@@ -325,7 +325,7 @@
     ]
   },
   "22": {
-    "record": "15-7",
+    "record": "15-8",
     "scorers": [
       {
         "name": "Deni Avdija",
@@ -342,7 +342,7 @@
       {
         "name": "Ja Morant",
         "position": "Guard",
-        "ppg": 16.1,
+        "ppg": 17.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png"
       }
     ]
@@ -486,12 +486,12 @@
     ]
   },
   "29": {
-    "record": "15-8",
+    "record": "16-8",
     "scorers": [
       {
         "name": "Ty Jerome",
         "position": "Guard",
-        "ppg": 22.3,
+        "ppg": 21.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png"
       },
       {
@@ -503,7 +503,7 @@
       {
         "name": "Cedric Coward",
         "position": "Forward",
-        "ppg": 15.9,
+        "ppg": 15.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png"
       }
     ]
@@ -647,7 +647,7 @@
     ]
   },
   "8": {
-    "record": "14-7",
+    "record": "14-8",
     "scorers": [
       {
         "name": "Cade Cunningham",
@@ -658,13 +658,13 @@
       {
         "name": "Duncan Robinson",
         "position": "Forward",
-        "ppg": 16.2,
+        "ppg": 15.8,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png"
       },
       {
         "name": "Isaiah Joe",
         "position": "Guard",
-        "ppg": 14.5,
+        "ppg": 15.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png"
       }
     ]
