@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06T19:34:50Z",
+  "updated": "2026-12-08T00:53:40Z",
   "curryId": "3975",
   "injuries": [
     {
-      "athleteId": "3975",
-      "name": "Stephen Curry",
+      "athleteId": "3134903",
+      "name": "Gary Payton II",
       "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
       "status": "Out",
-      "injury": "Right abdomen",
-      "returnDate": "2026-12-07",
-      "comment": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-      "updated": "2026-12-05T21:07Z"
+      "injury": "Left knee",
+      "returnDate": "2026-12-10",
+      "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+      "updated": "2026-12-07T14:59Z"
     },
     {
       "athleteId": "3102531",

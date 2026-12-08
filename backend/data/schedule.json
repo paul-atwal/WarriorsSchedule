@@ -822,7 +822,10 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "on",
+      "name": "NATIONAL BROADCASTING COMPANY",
+      "number": "260",
+      "logo": "https://zpmc.tmsimg.com/h3/NowShowing/91446/s10991_ll_h15_ad.png"
     }
   },
   {
