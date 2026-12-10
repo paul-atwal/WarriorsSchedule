@@ -3,18 +3,18 @@
     "record": "12-10"
   },
   "1": {
-    "record": "14-8",
+    "record": "14-9",
     "scorers": [
       {
         "name": "Jalen Johnson",
         "position": "Forward",
-        "ppg": 20.8,
+        "ppg": 20.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png"
       },
       {
         "name": "Nickeil Alexander-Walker",
         "position": "Guard",
-        "ppg": 20.4,
+        "ppg": 20.3,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png"
       },
       {
@@ -256,24 +256,24 @@
     ]
   },
   "2": {
-    "record": "15-8",
+    "record": "16-8",
     "scorers": [
       {
         "name": "Jayson Tatum",
         "position": "Forward",
-        "ppg": 26.0,
+        "ppg": 26.3,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png"
       },
       {
         "name": "Paul George",
         "position": "Forward",
-        "ppg": 19.1,
+        "ppg": 18.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png"
       },
       {
         "name": "Payton Pritchard",
         "position": "Guard",
-        "ppg": 13.4,
+        "ppg": 13.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png"
       }
     ]
@@ -371,24 +371,24 @@
     ]
   },
   "24": {
-    "record": "19-5",
+    "record": "20-5",
     "scorers": [
       {
         "name": "Victor Wembanyama",
         "position": "Forward",
-        "ppg": 31.4,
+        "ppg": 31.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png"
       },
       {
         "name": "Dylan Harper",
         "position": "Guard",
-        "ppg": 19.6,
+        "ppg": 18.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png"
       },
       {
         "name": "Stephon Castle",
         "position": "Guard",
-        "ppg": 17.5,
+        "ppg": 17.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png"
       }
     ]
@@ -486,7 +486,7 @@
     ]
   },
   "29": {
-    "record": "16-8",
+    "record": "16-9",
     "scorers": [
       {
         "name": "Ty Jerome",
