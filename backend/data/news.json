@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:54:38Z",
+  "updated": "2026-12-12T04:40:06Z",
   "curryId": "3975",
   "injuries": [
     {
@@ -7,22 +7,33 @@
       "name": "De'Anthony Melton",
       "position": "G",
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "injury": "Back (spasms)",
       "returnDate": "2026-12-12",
-      "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
-      "updated": "2026-12-11T04:34Z"
+      "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+      "updated": "2026-12-11T18:39Z"
+    },
+    {
+      "athleteId": "4397886",
+      "name": "Charles Bassey",
+      "position": "C",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png",
+      "status": "Day-To-Day",
+      "injury": "Quadriceps",
+      "returnDate": "2026-12-12",
+      "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
+      "updated": "2026-12-11T18:36Z"
     },
     {
       "athleteId": "6589",
       "name": "Draymond Green",
       "position": "F",
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
-      "status": "Out",
+      "status": "Day-To-Day",
       "injury": "Neck (not specified)",
       "returnDate": "2026-12-12",
-      "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
-      "updated": "2026-12-11T03:19Z"
+      "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
+      "updated": "2026-12-11T18:33Z"
     },
     {
       "athleteId": "4432171",
@@ -61,7 +72,7 @@
   "articles": [
     {
       "headline": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
-      "published": "2026-12-11T03:27:28Z",
+      "published": "2026-12-11T06:14:07Z",
       "url": "https://www.espn.com/nba/story/_/id/50747544/warriors-jimmy-butler-moses-moody-later-stages-rehab"
     },
     {
@@ -88,11 +99,6 @@
       "headline": "Draymond Green swats back at online critics, fuels Warriors' win over Celtics",
       "published": "2026-11-25T12:42:41Z",
       "url": "https://www.espn.com/nba/story/_/id/50570668/vocal-green-defensive-stop-buzzer-fuels-warriors-win"
-    },
-    {
-      "headline": "The clock is ticking on Steph Curry's final act with the Warriors",
-      "published": "2026-11-17T16:58:52Z",
-      "url": "https://www.espn.com/nba/story/_/id/50503111/steph-curry-warriors-race-injuries"
     }
   ]
 }

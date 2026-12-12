@@ -676,10 +676,10 @@
     "neutral": false,
     "arena": "Chase Center",
     "city": "San Francisco",
-    "status": "in",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "W",
+    "pts": 142,
+    "oppPts": 117,
     "tv": {
       "status": "none"
     }
@@ -755,9 +755,9 @@
   },
   {
     "id": "401910139",
-    "tipUtc": "2026-12-19T00:30:00Z",
+    "tipUtc": "2026-12-19T00:00:00Z",
     "date": "2026-12-18",
-    "time": "5:30 PM",
+    "time": "5:00 PM",
     "seasonType": "reg",
     "opponent": "Toronto Raptors",
     "opponentShort": "Raptors",
@@ -848,7 +848,10 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "on",
+      "name": "Sportsnet One",
+      "number": "912",
+      "logo": "https://zpmc.tmsimg.com/h3/NowShowing/68859/s68859_ll_h15_ac.png"
     }
   },
   {
