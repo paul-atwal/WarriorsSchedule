@@ -699,7 +699,7 @@
     "neutral": false,
     "arena": "Rocket Arena",
     "city": "Cleveland",
-    "status": "pre",
+    "status": "in",
     "wl": null,
     "pts": null,
     "oppPts": null,
@@ -874,7 +874,10 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "on",
+      "name": "AMERICAN BROADCASTING COMPANY",
+      "number": "131",
+      "logo": "https://zpmc.tmsimg.com/h3/NowShowing/19629/s28708_ll_h15_ac.png"
     }
   },
   {
@@ -897,7 +900,10 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "on",
+      "name": "Sportsnet One",
+      "number": "912",
+      "logo": "https://zpmc.tmsimg.com/h3/NowShowing/68859/s68859_ll_h15_ac.png"
     }
   },
   {

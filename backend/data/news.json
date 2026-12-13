@@ -1,39 +1,17 @@
 {
-  "updated": "2026-12-12T04:40:06Z",
+  "updated": "2026-12-13T03:25:25Z",
   "curryId": "3975",
   "injuries": [
-    {
-      "athleteId": "4066436",
-      "name": "De'Anthony Melton",
-      "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
-      "status": "Day-To-Day",
-      "injury": "Back (spasms)",
-      "returnDate": "2026-12-12",
-      "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
-      "updated": "2026-12-11T18:39Z"
-    },
-    {
-      "athleteId": "4397886",
-      "name": "Charles Bassey",
-      "position": "C",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png",
-      "status": "Day-To-Day",
-      "injury": "Quadriceps",
-      "returnDate": "2026-12-12",
-      "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
-      "updated": "2026-12-11T18:36Z"
-    },
     {
       "athleteId": "6589",
       "name": "Draymond Green",
       "position": "F",
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
-      "status": "Day-To-Day",
-      "injury": "Neck (not specified)",
-      "returnDate": "2026-12-12",
-      "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
-      "updated": "2026-12-11T18:33Z"
+      "status": "Out",
+      "injury": "Right shoulder (not specified)",
+      "returnDate": "2026-12-14",
+      "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+      "updated": "2026-12-12T17:43Z"
     },
     {
       "athleteId": "4432171",
@@ -70,6 +48,11 @@
     }
   ],
   "articles": [
+    {
+      "headline": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
+      "published": "2026-12-12T20:10:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game"
+    },
     {
       "headline": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
       "published": "2026-12-11T06:14:07Z",
