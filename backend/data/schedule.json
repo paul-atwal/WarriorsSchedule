@@ -699,10 +699,10 @@
     "neutral": false,
     "arena": "Rocket Arena",
     "city": "Cleveland",
-    "status": "in",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "W",
+    "pts": 116,
+    "oppPts": 106,
     "tv": {
       "status": "none"
     }
