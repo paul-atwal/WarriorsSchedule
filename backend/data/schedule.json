@@ -722,10 +722,10 @@
     "neutral": false,
     "arena": "FedExForum",
     "city": "Memphis",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "L",
+    "pts": 129,
+    "oppPts": 135,
     "tv": {
       "status": "none"
     }
@@ -849,9 +849,9 @@
     "oppPts": null,
     "tv": {
       "status": "on",
-      "name": "Sportsnet One",
-      "number": "912",
-      "logo": "https://zpmc.tmsimg.com/h3/NowShowing/68859/s68859_ll_h15_ac.png"
+      "name": "Sportsnet Pacific",
+      "number": "911",
+      "logo": "https://zpmc.tmsimg.com/h3/NowShowing/61714/s61714_ll_h15_aa.png"
     }
   },
   {

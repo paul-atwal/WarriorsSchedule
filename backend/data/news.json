@@ -1,29 +1,7 @@
 {
-  "updated": "2026-12-14T02:46:21Z",
+  "updated": "2026-12-15T09:00:46Z",
   "curryId": "3975",
   "injuries": [
-    {
-      "athleteId": "3134903",
-      "name": "Gary Payton II",
-      "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
-      "status": "Day-To-Day",
-      "injury": "Left knee (inflammation)",
-      "returnDate": "2026-12-14",
-      "comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
-      "updated": "2026-12-13T22:35Z"
-    },
-    {
-      "athleteId": "6589",
-      "name": "Draymond Green",
-      "position": "F",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
-      "status": "Day-To-Day",
-      "injury": "Right shoulder (not specified)",
-      "returnDate": "2026-12-14",
-      "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
-      "updated": "2026-12-13T22:26Z"
-    },
     {
       "athleteId": "4432171",
       "name": "Moses Moody",
@@ -88,11 +66,6 @@
       "headline": "Warriors rule Steph Curry out for next 3 games with oblique injury",
       "published": "2026-11-28T12:49:10Z",
       "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games"
-    },
-    {
-      "headline": "Draymond Green swats back at online critics, fuels Warriors' win over Celtics",
-      "published": "2026-11-25T12:42:41Z",
-      "url": "https://www.espn.com/nba/story/_/id/50570668/vocal-green-defensive-stop-buzzer-fuels-warriors-win"
     }
   ]
 }
