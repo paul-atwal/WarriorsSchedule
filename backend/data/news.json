@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-15T09:00:46Z",
+  "updated": "2026-12-16T05:19:10Z",
   "curryId": "3975",
   "injuries": [
+    {
+      "athleteId": "6589",
+      "name": "Draymond Green",
+      "position": "F",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
+      "status": "Day-To-Day",
+      "injury": "Right shoulder",
+      "returnDate": "2026-12-16",
+      "comment": "Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
+      "updated": "2026-12-15T22:08Z"
+    },
     {
       "athleteId": "4432171",
       "name": "Moses Moody",
