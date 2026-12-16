@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-16T05:19:10Z",
+  "updated": "2026-12-16T20:30:24Z",
   "curryId": "3975",
   "injuries": [
+    {
+      "athleteId": "3975",
+      "name": "Stephen Curry",
+      "position": "G",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+      "status": "Day-To-Day",
+      "injury": "Right elbow (inflammation)",
+      "returnDate": "2026-12-16",
+      "comment": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+      "updated": "2026-12-16T15:07Z"
+    },
     {
       "athleteId": "6589",
       "name": "Draymond Green",

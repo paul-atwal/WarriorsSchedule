@@ -325,12 +325,12 @@
     ]
   },
   "22": {
-    "record": "15-10",
+    "record": "15-11",
     "scorers": [
       {
         "name": "Deni Avdija",
         "position": "Forward",
-        "ppg": 24.0,
+        "ppg": 24.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png"
       },
       {
@@ -342,7 +342,7 @@
       {
         "name": "Ja Morant",
         "position": "Guard",
-        "ppg": 17.1,
+        "ppg": 17.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png"
       }
     ]
@@ -376,7 +376,7 @@
       {
         "name": "Victor Wembanyama",
         "position": "Forward",
-        "ppg": 32.2,
+        "ppg": 32.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png"
       },
       {
@@ -388,7 +388,7 @@
       {
         "name": "Stephon Castle",
         "position": "Guard",
-        "ppg": 17.6,
+        "ppg": 17.8,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png"
       }
     ]
@@ -583,19 +583,19 @@
       {
         "name": "Donovan Mitchell",
         "position": "Guard",
-        "ppg": 25.6,
+        "ppg": 25.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png"
       },
       {
         "name": "James Harden",
         "position": "Guard",
-        "ppg": 18.7,
+        "ppg": 18.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png"
       },
       {
         "name": "Evan Mobley",
         "position": "Center",
-        "ppg": 16.4,
+        "ppg": 16.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png"
       }
     ]
@@ -624,24 +624,24 @@
     ]
   },
   "7": {
-    "record": "13-10",
+    "record": "14-10",
     "scorers": [
       {
         "name": "Jamal Murray",
         "position": "Guard",
-        "ppg": 25.9,
+        "ppg": 25.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png"
       },
       {
         "name": "Nikola Jokic",
         "position": "Center",
-        "ppg": 23.8,
+        "ppg": 24.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png"
       },
       {
         "name": "Christian Braun",
         "position": "Guard",
-        "ppg": 13.4,
+        "ppg": 13.2,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png"
       }
     ]
