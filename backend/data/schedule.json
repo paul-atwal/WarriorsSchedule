@@ -745,10 +745,10 @@
     "neutral": false,
     "arena": "Gainbridge Fieldhouse",
     "city": "Indianapolis",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "L",
+    "pts": 106,
+    "oppPts": 129,
     "tv": {
       "status": "none"
     }
