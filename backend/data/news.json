@@ -1,18 +1,7 @@
 {
-  "updated": "2026-12-18T16:59:51Z",
+  "updated": "2026-12-19T16:09:28Z",
   "curryId": "3975",
   "injuries": [
-    {
-      "athleteId": "6589",
-      "name": "Draymond Green",
-      "position": "F",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
-      "status": "Day-To-Day",
-      "injury": "Abdomen",
-      "returnDate": "2026-12-18",
-      "comment": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-      "updated": "2026-12-17T21:51Z"
-    },
     {
       "athleteId": "4066436",
       "name": "De'Anthony Melton",
@@ -20,20 +9,20 @@
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
       "status": "Day-To-Day",
       "injury": "Left knee (soreness)",
-      "returnDate": "2026-12-18",
-      "comment": "Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",
-      "updated": "2026-12-17T21:48Z"
+      "returnDate": "2026-12-20",
+      "comment": "Melton (knee) has been ruled out for Friday's game at Toronto.",
+      "updated": "2026-12-19T04:47Z"
     },
     {
-      "athleteId": "3975",
-      "name": "Stephen Curry",
-      "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+      "athleteId": "6589",
+      "name": "Draymond Green",
+      "position": "F",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
       "status": "Day-To-Day",
-      "injury": "Right elbow (inflammation)",
-      "returnDate": "2026-12-18",
-      "comment": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
-      "updated": "2026-12-17T21:35Z"
+      "injury": "Abdomen",
+      "returnDate": "2026-12-20",
+      "comment": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+      "updated": "2026-12-19T04:47Z"
     },
     {
       "athleteId": "4432171",
@@ -94,11 +83,6 @@
       "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
       "published": "2026-11-30T05:10:37Z",
       "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
-    },
-    {
-      "headline": "Warriors rule Steph Curry out for next 3 games with oblique injury",
-      "published": "2026-11-28T12:49:10Z",
-      "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games"
     }
   ]
 }
