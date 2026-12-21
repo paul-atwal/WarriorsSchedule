@@ -794,10 +794,10 @@
     "neutral": false,
     "arena": "Fiserv Forum",
     "city": "Milwaukee",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "W",
+    "pts": 116,
+    "oppPts": 101,
     "tv": {
       "status": "none"
     }
@@ -1049,9 +1049,9 @@
   },
   {
     "id": "401910326",
-    "tipUtc": "2027-01-13T04:00:00Z",
+    "tipUtc": "2027-01-13T03:00:00Z",
     "date": "2027-01-12",
-    "time": "9:00 PM",
+    "time": "8:00 PM",
     "seasonType": "reg",
     "opponent": "Sacramento Kings",
     "opponentShort": "Kings",
