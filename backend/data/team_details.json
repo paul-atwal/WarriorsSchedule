@@ -1,6 +1,6 @@
 {
   "_warriors": {
-    "record": "15-13"
+    "record": "15-14"
   },
   "1": {
     "record": "17-11",
@@ -394,7 +394,7 @@
     ]
   },
   "25": {
-    "record": "15-13",
+    "record": "15-14",
     "scorers": [
       {
         "name": "Shai Gilgeous-Alexander",
@@ -440,30 +440,30 @@
     ]
   },
   "27": {
-    "record": "10-19",
+    "record": "11-19",
     "scorers": [
       {
         "name": "Anthony Davis",
         "position": "Forward",
-        "ppg": 24.7,
+        "ppg": 24.3,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png"
-      },
-      {
-        "name": "Trae Young",
-        "position": "Guard",
-        "ppg": 17.4,
-        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png"
       },
       {
         "name": "Kyshawn George",
         "position": "Forward",
-        "ppg": 17.1,
+        "ppg": 17.3,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png"
+      },
+      {
+        "name": "Trae Young",
+        "position": "Guard",
+        "ppg": 17.3,
+        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png"
       }
     ]
   },
   "28": {
-    "record": "12-16",
+    "record": "12-17",
     "scorers": [
       {
         "name": "Scottie Barnes",
@@ -472,16 +472,16 @@
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png"
       },
       {
-        "name": "RJ Barrett",
-        "position": "Forward",
-        "ppg": 19.8,
-        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png"
-      },
-      {
         "name": "Kawhi Leonard",
         "position": "Forward",
         "ppg": 19.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png"
+      },
+      {
+        "name": "RJ Barrett",
+        "position": "Forward",
+        "ppg": 19.3,
+        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png"
       }
     ]
   },
@@ -601,12 +601,12 @@
     ]
   },
   "6": {
-    "record": "16-11",
+    "record": "17-11",
     "scorers": [
       {
         "name": "Cooper Flagg",
         "position": "Forward",
-        "ppg": 26.6,
+        "ppg": 26.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png"
       },
       {
@@ -647,7 +647,7 @@
     ]
   },
   "8": {
-    "record": "16-12",
+    "record": "17-12",
     "scorers": [
       {
         "name": "Cade Cunningham",
@@ -658,13 +658,13 @@
       {
         "name": "Duncan Robinson",
         "position": "Forward",
-        "ppg": 15.4,
+        "ppg": 15.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png"
       },
       {
         "name": "Daniss Jenkins",
         "position": "Guard",
-        "ppg": 15.3,
+        "ppg": 15.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png"
       }
     ]

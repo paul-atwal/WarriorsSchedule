@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-22T18:25:40Z",
+  "updated": "2026-12-23T18:19:58Z",
   "curryId": "3975",
   "injuries": [
+    {
+      "athleteId": "3213",
+      "name": "Al Horford",
+      "position": "C",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png",
+      "status": "Day-To-Day",
+      "injury": "Back",
+      "returnDate": "2026-12-23",
+      "comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
+      "updated": "2026-12-23T15:01Z"
+    },
     {
       "athleteId": "3975",
       "name": "Stephen Curry",
@@ -9,20 +20,9 @@
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
       "status": "Day-To-Day",
       "injury": "Right elbow",
-      "returnDate": "2026-12-22",
-      "comment": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
-      "updated": "2026-12-22T15:02Z"
-    },
-    {
-      "athleteId": "3134903",
-      "name": "Gary Payton II",
-      "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
-      "status": "Day-To-Day",
-      "injury": "Left ankle (sprain)",
-      "returnDate": "2026-12-22",
-      "comment": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
-      "updated": "2026-12-22T01:28Z"
+      "returnDate": "2026-12-23",
+      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+      "updated": "2026-12-23T15:01Z"
     },
     {
       "athleteId": "4066436",
@@ -31,31 +31,20 @@
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
       "status": "Out",
       "injury": "Left knee (soreness)",
-      "returnDate": "2026-12-22",
-      "comment": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-      "updated": "2026-12-22T01:25Z"
-    },
-    {
-      "athleteId": "3213",
-      "name": "Al Horford",
-      "position": "C",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png",
-      "status": "Day-To-Day",
-      "injury": "Back",
-      "returnDate": "2026-12-22",
-      "comment": "Horford (back) is questionable for Tuesday's game against the Mavericks.",
-      "updated": "2026-12-22T01:23Z"
+      "returnDate": "2026-12-23",
+      "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+      "updated": "2026-12-23T02:39Z"
     },
     {
       "athleteId": "6589",
       "name": "Draymond Green",
       "position": "F",
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "injury": "Abdomen",
-      "returnDate": "2026-12-22",
-      "comment": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-      "updated": "2026-12-22T01:23Z"
+      "returnDate": "2026-12-23",
+      "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+      "updated": "2026-12-22T20:23Z"
     },
     {
       "athleteId": "4432171",
@@ -93,6 +82,11 @@
   ],
   "articles": [
     {
+      "headline": "Warriors rest Stephen Curry, Draymond Green, Al Horford in loss to Mavericks",
+      "published": "2026-12-23T11:27:49Z",
+      "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks"
+    },
+    {
       "headline": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
       "published": "2026-12-12T20:10:53Z",
       "url": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game"
@@ -106,11 +100,6 @@
       "headline": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
       "published": "2026-12-05T22:06:51Z",
       "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans"
-    },
-    {
-      "headline": "Stephen Curry back at Warriors practice as he nears return",
-      "published": "2026-12-05T13:23:35Z",
-      "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
     }
   ]
 }
