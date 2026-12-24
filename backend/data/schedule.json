@@ -843,10 +843,10 @@
     "neutral": false,
     "arena": "Intuit Dome",
     "city": "Inglewood",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "L",
+    "pts": 109,
+    "oppPts": 114,
     "tv": {
       "status": "on",
       "name": "Sportsnet Pacific",
@@ -1024,7 +1024,7 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "none"
     }
   },
   {
