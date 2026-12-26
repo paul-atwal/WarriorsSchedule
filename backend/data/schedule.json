@@ -869,10 +869,10 @@
     "neutral": false,
     "arena": "Chase Center",
     "city": "San Francisco",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "L",
+    "pts": 108,
+    "oppPts": 116,
     "tv": {
       "status": "on",
       "name": "AMERICAN BROADCASTING COMPANY",
@@ -1047,7 +1047,7 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "none"
     }
   },
   {
