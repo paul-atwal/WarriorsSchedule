@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:02:38Z",
+  "updated": "2026-12-27T17:34:33Z",
   "curryId": "3975",
   "injuries": [
     {
@@ -9,9 +9,20 @@
       "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
       "status": "Out",
       "injury": "Left knee (soreness)",
+      "returnDate": "2026-12-28",
+      "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
+      "updated": "2026-12-27T00:58Z"
+    },
+    {
+      "athleteId": "3975",
+      "name": "Stephen Curry",
+      "position": "G",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+      "status": "Day-To-Day",
+      "injury": "Elbow",
       "returnDate": "2026-12-27",
-      "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
-      "updated": "2026-12-25T00:52Z"
+      "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.",
+      "updated": "2026-12-27T00:52Z"
     },
     {
       "athleteId": "4432171",

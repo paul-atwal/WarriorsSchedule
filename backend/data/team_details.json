@@ -3,12 +3,12 @@
     "record": "15-16"
   },
   "1": {
-    "record": "18-11",
+    "record": "18-12",
     "scorers": [
       {
         "name": "Nickeil Alexander-Walker",
         "position": "Guard",
-        "ppg": 20.8,
+        "ppg": 20.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png"
       },
       {
@@ -20,7 +20,7 @@
       {
         "name": "Onyeka Okongwu",
         "position": "Forward",
-        "ppg": 14.9,
+        "ppg": 15.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png"
       }
     ]
@@ -49,7 +49,7 @@
     ]
   },
   "11": {
-    "record": "13-17",
+    "record": "14-17",
     "scorers": [
       {
         "name": "Pascal Siakam",
@@ -66,13 +66,13 @@
       {
         "name": "Aaron Nesmith",
         "position": "Guard",
-        "ppg": 13.5,
+        "ppg": 13.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png"
       }
     ]
   },
   "12": {
-    "record": "6-23",
+    "record": "6-24",
     "scorers": [
       {
         "name": "Darius Garland",
@@ -81,16 +81,16 @@
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png"
       },
       {
-        "name": "Aaron Gordon",
-        "position": "Forward",
-        "ppg": 16.0,
-        "img": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png"
-      },
-      {
         "name": "Brandon Ingram",
         "position": "Forward",
-        "ppg": 15.8,
+        "ppg": 16.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3913176.png"
+      },
+      {
+        "name": "Rui Hachimura",
+        "position": "Forward",
+        "ppg": 14.0,
+        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png"
       }
     ]
   },
@@ -187,12 +187,12 @@
     ]
   },
   "17": {
-    "record": "11-19",
+    "record": "12-19",
     "scorers": [
       {
         "name": "Julius Randle",
         "position": "Forward",
-        "ppg": 22.1,
+        "ppg": 22.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png"
       },
       {
@@ -204,7 +204,7 @@
       {
         "name": "Trey Murphy III",
         "position": "Forward",
-        "ppg": 15.8,
+        "ppg": 17.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png"
       }
     ]
@@ -233,7 +233,7 @@
     ]
   },
   "19": {
-    "record": "15-14",
+    "record": "16-14",
     "scorers": [
       {
         "name": "Franz Wagner",
@@ -250,7 +250,7 @@
       {
         "name": "Desmond Bane",
         "position": "Guard",
-        "ppg": 19.5,
+        "ppg": 19.8,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png"
       }
     ]
@@ -302,12 +302,12 @@
     ]
   },
   "21": {
-    "record": "15-15",
+    "record": "15-16",
     "scorers": [
       {
         "name": "Devin Booker",
         "position": "Guard",
-        "ppg": 26.5,
+        "ppg": 26.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png"
       },
       {
@@ -325,12 +325,12 @@
     ]
   },
   "22": {
-    "record": "17-13",
+    "record": "17-14",
     "scorers": [
       {
         "name": "Deni Avdija",
         "position": "Forward",
-        "ppg": 23.4,
+        "ppg": 22.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png"
       },
       {
@@ -342,7 +342,7 @@
       {
         "name": "Ja Morant",
         "position": "Guard",
-        "ppg": 18.2,
+        "ppg": 19.3,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png"
       }
     ]
@@ -417,18 +417,18 @@
     ]
   },
   "26": {
-    "record": "8-23",
+    "record": "8-24",
     "scorers": [
       {
         "name": "Keyonte George",
         "position": "Guard",
-        "ppg": 20.3,
+        "ppg": 20.2,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png"
       },
       {
         "name": "Lauri Markkanen",
         "position": "Forward",
-        "ppg": 18.0,
+        "ppg": 18.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png"
       },
       {
@@ -440,7 +440,7 @@
     ]
   },
   "27": {
-    "record": "11-20",
+    "record": "12-20",
     "scorers": [
       {
         "name": "Anthony Davis",
@@ -455,15 +455,15 @@
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png"
       },
       {
-        "name": "Trae Young",
-        "position": "Guard",
-        "ppg": 17.3,
-        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png"
+        "name": "AJ Dybantsa",
+        "position": "Forward",
+        "ppg": 17.4,
+        "img": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png"
       }
     ]
   },
   "28": {
-    "record": "12-18",
+    "record": "12-19",
     "scorers": [
       {
         "name": "Scottie Barnes",
@@ -472,21 +472,21 @@
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png"
       },
       {
+        "name": "RJ Barrett",
+        "position": "Forward",
+        "ppg": 19.7,
+        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png"
+      },
+      {
         "name": "Kawhi Leonard",
         "position": "Forward",
         "ppg": 19.5,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png"
-      },
-      {
-        "name": "RJ Barrett",
-        "position": "Forward",
-        "ppg": 19.3,
-        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png"
       }
     ]
   },
   "29": {
-    "record": "21-11",
+    "record": "22-11",
     "scorers": [
       {
         "name": "Ty Jerome",
@@ -497,24 +497,24 @@
       {
         "name": "Cedric Coward",
         "position": "Forward",
-        "ppg": 17.9,
+        "ppg": 17.8,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png"
       },
       {
         "name": "Cameron Boozer",
         "position": "Forward",
-        "ppg": 15.8,
+        "ppg": 15.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5041935.png"
       }
     ]
   },
   "3": {
-    "record": "8-24",
+    "record": "8-25",
     "scorers": [
       {
         "name": "Zion Williamson",
         "position": "Forward",
-        "ppg": 22.5,
+        "ppg": 22.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png"
       },
       {
@@ -524,15 +524,15 @@
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png"
       },
       {
-        "name": "Jalen Green",
-        "position": "Guard",
-        "ppg": 16.3,
-        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png"
+        "name": "Michael Porter Jr.",
+        "position": "Forward",
+        "ppg": 16.6,
+        "img": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png"
       }
     ]
   },
   "30": {
-    "record": "11-18",
+    "record": "12-18",
     "scorers": [
       {
         "name": "Brandon Miller",
@@ -549,13 +549,13 @@
       {
         "name": "Naz Reid",
         "position": "Center",
-        "ppg": 17.2,
+        "ppg": 17.7,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png"
       }
     ]
   },
   "4": {
-    "record": "13-17",
+    "record": "13-18",
     "scorers": [
       {
         "name": "Norman Powell",
@@ -566,7 +566,7 @@
       {
         "name": "Caleb Wilson",
         "position": "Forward",
-        "ppg": 18.9,
+        "ppg": 17.9,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5095151.png"
       },
       {
@@ -601,12 +601,12 @@
     ]
   },
   "6": {
-    "record": "18-11",
+    "record": "19-11",
     "scorers": [
       {
         "name": "Cooper Flagg",
         "position": "Forward",
-        "ppg": 27.1,
+        "ppg": 27.6,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png"
       },
       {
@@ -647,7 +647,7 @@
     ]
   },
   "8": {
-    "record": "17-13",
+    "record": "18-13",
     "scorers": [
       {
         "name": "Cade Cunningham",
@@ -658,13 +658,13 @@
       {
         "name": "Duncan Robinson",
         "position": "Forward",
-        "ppg": 15.3,
+        "ppg": 15.4,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png"
       },
       {
         "name": "Daniss Jenkins",
         "position": "Guard",
-        "ppg": 15.3,
+        "ppg": 15.1,
         "img": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png"
       }
     ]
