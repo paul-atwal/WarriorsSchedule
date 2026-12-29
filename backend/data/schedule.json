@@ -921,10 +921,10 @@
     "neutral": false,
     "arena": "Mortgage Matchup Center",
     "city": "Phoenix",
-    "status": "pre",
-    "wl": null,
-    "pts": null,
-    "oppPts": null,
+    "status": "post",
+    "wl": "L",
+    "pts": 107,
+    "oppPts": 110,
     "tv": {
       "status": "none"
     }
@@ -1070,7 +1070,7 @@
     "pts": null,
     "oppPts": null,
     "tv": {
-      "status": "tba"
+      "status": "none"
     }
   },
   {
