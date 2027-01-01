@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-31T19:10:19Z",
+  "updated": "2027-01-01T19:10:16Z",
   "curryId": "3975",
   "injuries": [
+    {
+      "athleteId": "4709138",
+      "name": "Brandin Podziemski",
+      "position": "G",
+      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
+      "status": "Out",
+      "injury": "Oblique (strain)",
+      "returnDate": "2027-01-15",
+      "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+      "updated": "2026-12-31T21:39Z"
+    },
     {
       "athleteId": "3134903",
       "name": "Gary Payton II",
@@ -14,17 +25,6 @@
       "updated": "2026-12-31T05:43Z"
     },
     {
-      "athleteId": "6583",
-      "name": "Anthony Davis",
-      "position": "F",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png",
-      "status": "Day-To-Day",
-      "injury": "Not Injury Related",
-      "returnDate": "2027-01-02",
-      "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-      "updated": "2026-12-31T05:43Z"
-    },
-    {
       "athleteId": "3975",
       "name": "Stephen Curry",
       "position": "G",
@@ -34,17 +34,6 @@
       "returnDate": "2027-01-02",
       "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
       "updated": "2026-12-31T05:43Z"
-    },
-    {
-      "athleteId": "4709138",
-      "name": "Brandin Podziemski",
-      "position": "G",
-      "img": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
-      "status": "Day-To-Day",
-      "injury": "Hip",
-      "returnDate": "2027-01-02",
-      "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
-      "updated": "2026-12-31T05:41Z"
     },
     {
       "athleteId": "4066436",
@@ -70,6 +59,16 @@
     }
   ],
   "articles": [
+    {
+      "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
+      "published": "2027-01-01T14:39:11Z",
+      "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
+    },
+    {
+      "headline": "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
+      "published": "2026-12-31T22:30:38Z",
+      "url": "https://www.espn.com/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
+    },
     {
       "headline": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
       "published": "2026-12-31T06:58:51Z",
